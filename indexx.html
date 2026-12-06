@@ -1,0 +1,215 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>MARCOX AI - Official Download</title>
+<link href="https://fonts.googleapis.com/css2?family=Press+Start+2P&family=Inter:wght@400;600;700;800&display=swap" rel="stylesheet">
+<style>
+*{margin:0;padding:0;box-sizing:border-box;font-family:Inter,system-ui,Arial,sans-serif}
+body{background:#4A7C2E;color:#111}
+.marquee-bar{background:#3E8E2F;border-bottom:4px solid #2E6B22;color:#fff;overflow:hidden;white-space:nowrap;padding:8px 0;font-size:12px;font-weight:800;letter-spacing:.5px;text-shadow:2px 2px 0 #1B3A14}
+.marquee-track{display:inline-block;white-space:nowrap;animation:jalan 20s linear infinite}
+.marquee-track span{padding:0 20px}
+@keyframes jalan{from{transform:translateX(0)}to{transform:translateX(-50%)}}
+.topbar{background:#1B1B1B;color:#fff;padding:12px 20px;border-bottom:4px solid #000}
+.topbar-inner{max-width:960px;margin:0 auto;display:flex;justify-content:space-between;align-items:center}
+.topbar-inner b{font-family:'Press Start 2P',monospace;font-size:13px}
+.topbar-inner b span{color:#55FF55}
+.topbar-inner .off{font-size:10px;background:#333;padding:7px 10px;border:2px solid #000;color:#FFD700}
+.wrap{max-width:960px;margin:0 auto;padding:0 20px}
+.hero{display:flex;gap:28px;align-items:center;padding:40px 0 28px;flex-wrap:wrap}
+.hero-left{flex:1;min-width:280px;background:#fff;border:4px solid #000;box-shadow:8px 8px 0 rgba(0,0,0,.3);padding:22px}
+.hero-left h1{font-family:'Press Start 2P',monospace;font-size:28px;line-height:1.5}
+.hero-left h1 span{color:#2E9E2E;text-shadow:3px 3px 0 #1B3A14}
+.hero-left p{color:#333;font-size:15px;line-height:1.6;margin:16px 0;font-weight:600}
+.badge{display:inline-block;background:#FFD700;color:#000;border:3px solid #000;padding:8px 10px;font-size:11px;font-weight:800;margin-bottom:14px;box-shadow:3px 3px 0 #000}
+.trust{display:flex;gap:10px;flex-wrap:wrap;font-size:12px;color:#333;font-weight:700}
+.trust span{background:#E8F5E9;border:2px solid #000;padding:6px 8px}
+.hero-right{width:360px;max-width:100%;margin:0 auto}
+.card{background:#C9A86A;border:4px solid #000;box-shadow:8px 8px 0 rgba(0,0,0,.35);padding:20px}
+.app-head{display:flex;gap:14px;align-items:center;background:#fff;border:3px solid #000;padding:12px}
+.app-icon{width:68px;height:68px;border:3px solid #000;overflow:hidden;background:#fff;flex-shrink:0}
+.app-icon img{width:100%;height:100%;object-fit:cover}
+.app-head h2{font-family:'Press Start 2P',monospace;font-size:14px;line-height:1.4}
+.app-head p{font-size:12px;color:#555;margin-top:6px;font-weight:700}
+.verified{color:#2E9E2E;font-size:11px;font-weight:800;margin-top:4px}
+.meta{display:grid;grid-template-columns:1fr 1fr 1fr;gap:10px;margin:16px 0}
+.meta div{background:#fff;border:3px solid #000;padding:10px 6px;text-align:center;box-shadow:3px 3px 0 rgba(0,0,0,.3)}
+.meta b{font-family:'Press Start 2P',monospace;font-size:11px}
+.meta span{font-size:10px;color:#555;font-weight:700;display:block;margin-top:6px}
+.btn{width:100%;background:#5B9B2F;background-image:linear-gradient(#6ABF3A,#3E8E2F);color:#fff;border:3px solid #000;padding:16px;font-size:14px;font-weight:800;cursor:pointer;text-shadow:2px 2px 0 #000;box-shadow:inset 0 -4px 0 rgba(0,0,0,.4), 4px 4px 0 #000}
+.btn small{display:block;font-weight:700;font-size:11px;margin-top:4px;text-shadow:1px 1px 0 #000}
+.btn:disabled{background:#8D8D8D;color:#fff;cursor:not-allowed;box-shadow:4px 4px 0 #000}
+.btn-saluran{width:100%;display:block;text-align:center;background:#25D366;border:3px solid #000;padding:13px;font-size:13px;font-weight:800;text-decoration:none;margin-top:12px;color:#fff;text-shadow:2px 2px 0 rgba(0,0,0,.5);box-shadow:inset 0 -4px 0 rgba(0,0,0,.3),4px 4px 0 #000}
+.btn-saluran small{display:block;font-weight:600;font-size:11px;margin-top:2px}
+.note{font-size:11px;color:#333;text-align:center;margin-top:10px;line-height:1.5;font-weight:600;background:rgba(255,255,255,.7);padding:8px;border:2px solid #000}
+.timer-label{font-family:'Press Start 2P',monospace;font-size:9px;color:#000;text-align:center;margin-bottom:12px;background:#FFD700;border:3px solid #000;padding:8px;box-shadow:3px 3px 0 #000}
+.timer{display:flex;justify-content:center;gap:8px;margin-bottom:16px}
+.t-box{background:#fff;border:3px solid #000;width:68px;padding:10px 0 8px;text-align:center;box-shadow:3px 3px 0 #000}
+.t-box b{font-family:'Press Start 2P',monospace;font-size:18px;color:#2E9E2E;display:block;line-height:1}
+.t-box span{font-size:9px;font-weight:800;color:#555;display:block;margin-top:6px}
+.t-dot{font-size:20px;font-weight:800;color:#000;padding-top:8px}
+.section{padding:32px 0 10px}
+.section h2{font-family:'Press Start 2P',monospace;font-size:18px;margin-bottom:10px;background:#fff;border:4px solid #000;padding:12px;display:inline-block;box-shadow:5px 5px 0 rgba(0,0,0,.3)}
+.section>p{color:#111;font-size:14px;line-height:1.6;margin:14px 0 18px;font-weight:600;background:rgba(255,255,255,.9);border:2px solid #000;padding:10px}
+.grid{display:grid;grid-template-columns:1fr 1fr 1fr;gap:14px}
+@media(max-width:640px){.grid{grid-template-columns:1fr}.hero-left h1{font-size:20px}}
+.feat{background:#fff;border:3px solid #000;padding:16px;box-shadow:5px 5px 0 rgba(0,0,0,.3)}
+.feat-icon{width:42px;height:42px;background:#3E8E2F;color:#fff;display:flex;align-items:center;justify-content:center;font-size:18px;font-weight:800;margin-bottom:12px;border:3px solid #000}
+.feat b{font-family:'Press Start 2P',monospace;font-size:10px;line-height:1.6;display:block}
+.feat p{font-size:13px;color:#444;line-height:1.6;margin-top:8px;font-weight:600}
+.steps{display:grid;grid-template-columns:1fr 1fr 1fr 1fr;gap:12px}
+@media(max-width:640px){.steps{grid-template-columns:1fr 1fr}}
+.step{background:#FFF8DC;border:3px solid #000;padding:14px;box-shadow:4px 4px 0 rgba(0,0,0,.3)}
+.step span{width:30px;height:30px;background:#2E9E2E;color:#fff;display:flex;align-items:center;justify-content:center;font-size:13px;font-weight:800;margin-bottom:10px;border:2px solid #000}
+.step b{font-size:13px}
+.step p{font-size:12px;color:#444;line-height:1.5;margin-top:4px;font-weight:600}
+.faq{background:#fff;border:3px solid #000;padding:14px;margin-bottom:10px;box-shadow:4px 4px 0 rgba(0,0,0,.25)}
+.faq b{font-size:13px}
+.faq p{font-size:13px;color:#444;line-height:1.6;margin-top:6px;font-weight:600}
+.footer{background:#1B1B1B;color:#fff;border:4px solid #000;margin-top:36px;padding:20px 0;text-align:center;font-size:12px;line-height:1.7}
+.footer b{color:#55FF55;font-family:'Press Start 2P',monospace;font-size:11px}
+.popup-bg{position:fixed;inset:0;background:rgba(0,0,0,.7);display:none;align-items:center;justify-content:center;z-index:99;padding:20px}
+.popup{background:#C9A86A;border:4px solid #000;padding:24px;width:100%;max-width:380px;text-align:center;box-shadow:8px 8px 0 rgba(0,0,0,.5)}
+.popup-icon{width:64px;height:64px;border:3px solid #000;overflow:hidden;margin:0 auto 14px;background:#fff}
+.popup-icon img{width:100%;height:100%;object-fit:cover}
+.popup h3{font-family:'Press Start 2P',monospace;font-size:13px;margin-bottom:10px;line-height:1.6}
+.popup p{font-size:13px;color:#333;line-height:1.6;margin-bottom:14px;font-weight:600}
+.popup-info{background:#fff;border:3px solid #000;padding:12px;font-size:13px;color:#111;line-height:1.7;margin-bottom:16px;text-align:left;font-weight:600}
+.p-btn{display:flex;gap:10px}
+.p-btn button{flex:1;padding:13px;border:3px solid #000;font-weight:800;font-size:13px;cursor:pointer;box-shadow:3px 3px 0 #000}
+.p-ya{background:#5B9B2F;color:#fff;text-shadow:1px 1px 0 #000}
+.p-batal{background:#E0E0E0;color:#111}
+</style>
+</head>
+<body>
+
+<div class="marquee-bar">
+  <div class="marquee-track">
+    <span>⛏️ RILIS 12 DES 2026 • 18.30 WIB ⛏️ JOIN SALURAN MARCOX AI ⛏️ MARCOX AI v1.7.3 - GRATIS • TANPA IKLAN ⛏️</span>
+    <span>⛏️ RILIS 12 DES 2026 • 18.30 WIB ⛏️ JOIN SALURAN MARCOX AI ⛏️ MARCOX AI v1.7.3 - GRATIS • TANPA IKLAN ⛏️</span>
+  </div>
+</div>
+
+<div class="topbar"><div class="topbar-inner"><b>MARCOX <span>PRODUCTION</span></b><span class="off">★ OFFICIAL REAL ★</span></div></div>
+<div class="wrap">
+  <div class="hero">
+    <div class="hero-left">
+      <div class="badge">● VERSI 1.7.3 - STABIL & TERVERIFIKASI</div>
+      <h1>MARCOX <span>AI</span><br>ASISTEN AI<br>UNTUK INDONESIA.</h1>
+      <p>MARCOX AI membantu Anda belajar, bekerja, dan mengembangkan ide dengan lebih cepat. Berbahasa Indonesia, ringan, dan gratis.</p>
+      <div class="trust"><span>525 KB</span><span>Android 7.0+</span><span>100% Gratis</span></div>
+    </div>
+    <div class="hero-right">
+      <div class="card">
+        <div class="app-head">
+          <div class="app-icon"><img src="https://cdn.phototourl.com/anon/2026-12-05-d0d081b6-8f8d-470a-b717-ca6871ff8807.jpg"></div>
+          <div><h2>MARCOX AI</h2><p>MARCOX PRODUCTION</p><div class="verified">✓ APLIKASI TERVERIFIKASI</div></div>
+        </div>
+        <div class="meta"><div><b>1.7.3</b><span>VERSI</span></div><div><b>525 KB</b><span>UKURAN</span></div><div><b>12 DES 2026</b><span>DIPERBARUI</span></div></div>
+
+        <div id="timerWrap">
+          <div class="timer-label">⏳ RILIS DALAM ⏳</div>
+          <div class="timer">
+            <div class="t-box"><b id="d">00</b><span>HARI</span></div>
+            <div class="t-dot">:</div>
+            <div class="t-box"><b id="h">00</b><span>JAM</span></div>
+            <div class="t-dot">:</div>
+            <div class="t-box"><b id="m">00</b><span>MENIT</span></div>
+            <div class="t-dot">:</div>
+            <div class="t-box"><b id="s">00</b><span>DETIK</span></div>
+          </div>
+        </div>
+
+        <!-- TOMBOL TERKUNCI ADA GEMBOK, TANPA TEKS TAMBAHAN -->
+        <button class="btn" id="downloadBtn" disabled>🔒 BELUM RILIS</button>
+        <a href="https://whatsapp.com/channel/0029VbBoyF18KMqoyKwtC33x" target="_blank" class="btn-saluran">JOIN SALURAN<small>Info Update & Pengumuman MARCOX AI</small></a>
+        <div class="note">Dengan mengunduh, Anda menyetujui untuk menginstal aplikasi dari sumber resmi MARCOX PRODUCTION.</div>
+      </div>
+    </div>
+  </div>
+
+  <div class="section">
+    <h2>🎮 FITUR UTAMA</h2>
+    <p>Dibangun untuk kebutuhan harian, bukan sekadar chatbot biasa.</p>
+    <div class="grid">
+      <div class="feat"><div class="feat-icon">◐</div><b>CHAT AI KONTEKSTUAL</b><p>Memahami konteks percakapan sebelumnya sehingga jawaban lebih nyambung dan relevan.</p></div>
+      <div class="feat"><div class="feat-icon">▦</div><b>ANALISIS GAMBAR</b><p>Unggah foto atau screenshot, dan MARCOX AI akan menjelaskan isinya secara detail.</p></div>
+      <div class="feat"><div class="feat-icon">≡</div><b>RIWAYAT TERSIMPAN</b><p>Semua percakapan tersimpan otomatis di perangkat Anda, dapat diakses kapan saja.</p></div>
+      <div class="feat"><div class="feat-icon">⚡</div><b>RINGAN & CEPAT</b><p>Hanya 525 KB. Tidak membebani RAM, tidak membuat perangkat panas, dan hemat baterai.</p></div>
+      <div class="feat"><div class="feat-icon">ID</div><b>BAHASA INDONESIA</b><p>Dioptimalkan untuk Bahasa Indonesia sehari-hari, jelas dan mudah dipahami.</p></div>
+      <div class="feat"><div class="feat-icon">◈</div><b>PRIVASI TERJAGA</b><p>Riwayat percakapan hanya tersimpan di perangkat Anda, tidak dibagikan.</p></div>
+    </div>
+  </div>
+
+  <div class="section">
+    <h2>🛠️ CARA INSTALASI</h2>
+    <p>Instalasi hanya membutuhkan waktu kurang dari 1 menit.</p>
+    <div class="steps">
+      <div class="step"><span>1</span><b>Unduh Aplikasi</b><p>Klik tombol Download dan konfirmasi unduhan.</p></div>
+      <div class="step"><span>2</span><b>Izinkan Instalasi</b><p>Jika muncul peringatan, pilih Izinkan / Tetap Download.</p></div>
+      <div class="step"><span>3</span><b>Instal</b><p>Buka file yang telah diunduh, lalu pilih Instal.</p></div>
+      <div class="step"><span>4</span><b>Selesai</b><p>Buka MARCOX AI dan mulai percakapan pertama Anda.</p></div>
+    </div>
+  </div>
+
+  <div class="section">
+    <h2>❓ PERTANYAAN UMUM</h2>
+    <div class="faq"><b>Apakah MARCOX AI berbayar?</b><p>Tidak. MARCOX AI 100% gratis untuk digunakan.</p></div>
+    <div class="faq"><b>Apakah perlu membuat akun?</b><p>Tidak perlu. Setelah instalasi, aplikasi dapat langsung digunakan tanpa registrasi.</p></div>
+    <div class="faq"><b>Perangkat apa yang didukung?</b><p>Semua perangkat Android 7.0 ke atas. Termasuk perangkat dengan spesifikasi rendah.</p></div>
+    <div class="faq"><b>Apakah data saya aman?</b><p>Ya. Riwayat percakapan hanya disimpan secara lokal di perangkat Anda.</p></div>
+  </div>
+
+  <div class="footer"><b>MARCOX PRODUCTION</b><br>© 2026 MARCOX PRODUCTION. All Rights Reserved.<br>MARCOX AI - Dibuat di Indonesia</div>
+</div>
+
+<div class="popup-bg" id="popupDownload">
+  <div class="popup">
+    <div class="popup-icon"><img src="https://cdn.phototourl.com/anon/2026-12-05-d0d081b6-8f8d-470a-b717-ca6871ff8807.jpg"></div>
+    <h3>UNDUH MARCOX AI?</h3>
+    <p>Anda akan mengunduh file instalasi resmi dari MARCOX PRODUCTION.</p>
+    <div class="popup-info"><b>Nama Aplikasi:</b> MARCOX AI<br><b>Versi:</b> 1.7.3 - Final<br><b>Ukuran:</b> 525 KB<br><b>Pengembang:</b> MARCOX PRODUCTION<br><b>Harga:</b> Gratis</div>
+    <div class="p-btn">
+      <button class="p-batal" onclick="tutupPopup()">Batal</button>
+      <button class="p-ya" onclick="downloadSekarang()">Ya, Unduh</button>
+    </div>
+  </div>
+</div>
+
+<script>
+function bukaPopup(){ document.getElementById('popupDownload').style.display='flex'; }
+function tutupPopup(){ document.getElementById('popupDownload').style.display='none'; }
+function downloadSekarang(){
+  tutupPopup();
+  window.location.href = "https://github.com/marcoxai/marcoxai-dow/raw/main/marcoxai-v1.7-3%20(1)%20(1).apk";
+}
+document.getElementById('popupDownload').addEventListener('click', function(e){ if(e.target === this) tutupPopup(); });
+const target = new Date('2026-12-12T18:30:00+07:00').getTime();
+const downloadBtn = document.getElementById('downloadBtn');
+function updateTimer(){
+  const now = Date.now();
+  const selisih = target - now;
+  if(selisih <= 0){
+    document.getElementById('timerWrap').style.display='none';
+    downloadBtn.disabled = false;
+    downloadBtn.innerHTML = 'DOWNLOAD MARCOX AI';
+    downloadBtn.onclick = bukaPopup;
+    clearInterval(timerInterval);
+    return;
+  }
+  const hari = Math.floor(selisih / (1000*60*60*24));
+  const jam = Math.floor((selisih % (1000*60*60*24)) / (1000*60*60));
+  const menit = Math.floor((selisih % (1000*60*60)) / (1000*60));
+  const detik = Math.floor((selisih % (1000*60)) / 1000);
+  document.getElementById('d').innerText = String(hari).padStart(2,'0');
+  document.getElementById('h').innerText = String(jam).padStart(2,'0');
+  document.getElementById('m').innerText = String(menit).padStart(2,'0');
+  document.getElementById('s').innerText = String(detik).padStart(2,'0');
+}
+const timerInterval = setInterval(updateTimer, 1000);
+updateTimer();
+</script>
+</body>
+</html>
