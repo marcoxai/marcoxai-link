@@ -86,6 +86,7 @@ body{background:#4A7C2E;color:#111}
 .apps-wrap .hero-right{margin:0}
 .judul-apps{width:100%;text-align:center}
 .judul-apps h2{font-family:'Press Start 2P',monospace;font-size:18px;background:#fff;border:4px solid #000;padding:12px;display:inline-block;box-shadow:5px 5px 0 rgba(0,0,0,.3)}
+.music-badge{background:#FFD700;color:#000;border:3px solid #000;padding:8px;text-align:center;font-family:'Press Start 2P',monospace;font-size:9px;margin-bottom:16px;box-shadow:3px 3px 0 #000}
 </style>
 </head>
 <body>
@@ -118,7 +119,7 @@ body{background:#4A7C2E;color:#111}
           <div class="app-icon"><img src="https://cdn.phototourl.com/anon/2026-12-06-fc09e4c1-df11-4935-8b26-791ab56fb645.jpg"></div>
           <div><h2>CHOQZ AI</h2><p>MARCOX PRODUCTION</p><div class="verified">✓ APLIKASI TERVERIFIKASI</div></div>
         </div>
-        <div class="meta"><div><b>1.0.0</b><span>VERSI</span></div><div><b>540 KB</b><span>UKURAN</span></div><div><b>8 DES 2026</b><span>DIPERBARUI</span></div></div>
+        <div class="meta"><div><b>1.0.0</b><span>VERSI</span></div><div><b>540 KB</b><span>UKURAN</span></div><div><b>8 DES 2026</b><span>RILIS</span></div></div>
         <div id="timerWrapChoqz">
           <div class="timer-label">⏳ RILIS DALAM ⏳</div>
           <div class="timer">
@@ -141,7 +142,7 @@ body{background:#4A7C2E;color:#111}
           <div class="app-icon"><img src="https://cdn.phototourl.com/anon/2026-12-05-d0d081b6-8f8d-470a-b717-ca6871ff8807.jpg"></div>
           <div><h2>MARCOX AI</h2><p>MARCOX PRODUCTION</p><div class="verified">✓ APLIKASI TERVERIFIKASI</div></div>
         </div>
-        <div class="meta"><div><b>1.7.3</b><span>VERSI</span></div><div><b>525 KB</b><span>UKURAN</span></div><div><b>12 DES 2026</b><span>DIPERBARUI</span></div></div>
+        <div class="meta"><div><b>1.7.3</b><span>VERSI</span></div><div><b>525 KB</b><span>UKURAN</span></div><div><b>12 DES 2026</b><span>RILIS</span></div></div>
         <div id="timerWrapMarcox">
           <div class="timer-label">⏳ RILIS DALAM ⏳</div>
           <div class="timer">
@@ -156,6 +157,22 @@ body{background:#4A7C2E;color:#111}
         <div class="note">Dengan mengunduh, Anda menyetujui untuk menginstal aplikasi dari sumber resmi MARCOX PRODUCTION.</div>
       </div>
     </div>
+
+    <!-- APP 3: MARCOX MUSIC - BARU DITAMBAH, GAK PAKE TIMER -->
+    <div class="hero-right">
+      <div class="card">
+        <div class="app-head">
+          <div class="app-icon"><img src="https://cdn.phototourl.com/anon/2026-12-07-340d15d8-ad89-4f32-8b7a-136a5a4394e3.webp"></div>
+          <div><h2>MARCOX MUSIC</h2><p>MARCOX PRODUCTION</p><div class="verified">✓ APLIKASI TERVERIFIKASI</div></div>
+        </div>
+        <div class="meta"><div><b>1.2.2</b><span>VERSI</span></div><div><b>6 MB</b><span>UKURAN</span></div><div><b>7 DES 2026</b><span>RILIS</span></div></div>
+        <div class="music-badge">✅ SUDAH RILIS - LANGSUNG DOWNLOAD ✅</div>
+        <button class="btn" id="downloadBtnMusic" onclick="bukaPopup('popupMusic')">DOWNLOAD MARCOX MUSIC<small>Klik Untuk Download - Gratis</small></button>
+        <a href="https://whatsapp.com/channel/0029VbBoyF18KMqoyKwtC33x" target="_blank" class="btn-saluran">JOIN SALURAN<small>Info Update & Pengumuman MARCOX MUSIC</small></a>
+        <div class="note">Dengan mengunduh, Anda menyetujui untuk menginstal aplikasi dari sumber resmi MARCOX PRODUCTION.</div>
+      </div>
+    </div>
+
   </div>
 
   <div class="section">
@@ -188,6 +205,7 @@ body{background:#4A7C2E;color:#111}
     <div class="faq"><b>Apakah perlu membuat akun?</b><p>Tidak perlu. Setelah instalasi, aplikasi dapat langsung digunakan tanpa registrasi.</p></div>
     <div class="faq"><b>Perangkat apa yang didukung?</b><p>Semua perangkat Android 7.0 ke atas. Termasuk perangkat dengan spesifikasi rendah.</p></div>
     <div class="faq"><b>Apakah data saya aman?</b><p>Ya. Riwayat percakapan hanya disimpan secara lokal di perangkat Anda.</p></div>
+    <div class="faq"><b>Apakah semua aplikasi MARCOX PRODUCTION gratis?</b><p>Ya. Seluruh aplikasi yang dikembangkan oleh MARCOX PRODUCTION, termasuk MARCOX AI, CHOQZ AI, dan MARCOX MUSIC, dapat diunduh dan digunakan secara gratis. Anda tidak perlu membeli, berlangganan, atau membayar biaya tersembunyi apa pun. Kami berkomitmen menghadirkan aplikasi berkualitas untuk semua pengguna Indonesia, tanpa batas.</p></div>
   </div>
 
   <div class="footer"><b>MARCOX PRODUCTION</b><br>© 2026 MARCOX PRODUCTION. All Rights Reserved.<br>MARCOX AI & CHOQZ AI - Dibuat di Indonesia</div>
@@ -215,6 +233,17 @@ body{background:#4A7C2E;color:#111}
   </div>
 </div>
 
+<!-- POPUP MARCOX MUSIC - BARU -->
+<div class="popup-bg" id="popupMusic">
+  <div class="popup">
+    <div class="popup-icon"><img src="https://cdn.phototourl.com/anon/2026-12-07-340d15d8-ad89-4f32-8b7a-136a5a4394e3.webp"></div>
+    <h3>UNDUH MARCOX MUSIC?</h3>
+    <p>Anda akan mengunduh file instalasi resmi dari MARCOX PRODUCTION.</p>
+    <div class="popup-info"><b>Nama Aplikasi:</b> MARCOX MUSIC<br><b>Versi:</b> 1.2.2 - Final<br><b>Ukuran:</b> 6 MB<br><b>Pengembang:</b> MARCOX PRODUCTION<br><b>Harga:</b> Gratis</div>
+    <div class="p-btn"><button class="p-batal" onclick="tutupPopup('popupMusic')">Batal</button><button class="p-ya" onclick="downloadMusic()">Ya, Unduh</button></div>
+  </div>
+</div>
+
 <script>
 function bukaPopup(id){ document.getElementById(id).style.display='flex'; }
 function tutupPopup(id){ document.getElementById(id).style.display='none'; }
@@ -231,8 +260,15 @@ function downloadMarcox(){
   window.location.href = "https://github.com/marcoxai/marcoxai-dow/raw/main/marcoxai-v1.7-3%20(1)%20(1).apk";
 }
 
+// === MARCOX MUSIC - BARU, LANGSUNG DOWNLOAD, GAK PAKE TIMER ===
+function downloadMusic(){
+  tutupPopup('popupMusic');
+  window.location.href = "https://raw.githubusercontent.com/marcoxai/marcoxmusic/3d5bf17ab261862da32d162fc52c8269e33ac7d1/MARCOX_Music_v1.2.2_1796628165124.apk";
+}
+
 document.getElementById('popupChoqz').addEventListener('click', function(e){ if(e.target === this) tutupPopup('popupChoqz'); });
 document.getElementById('popupMarcox').addEventListener('click', function(e){ if(e.target === this) tutupPopup('popupMarcox'); });
+document.getElementById('popupMusic').addEventListener('click', function(e){ if(e.target === this) tutupPopup('popupMusic'); });
 
 // TIMER DIKUNCI TANGGAL ASLI - GAK NGULANG WALAU KELUAR / REFRESH
 function jalaninTimer(targetStr, prefix, btnId, wrapId, popupId, teksDownload, keySimpan){
@@ -265,5 +301,6 @@ function jalaninTimer(targetStr, prefix, btnId, wrapId, popupId, teksDownload, k
 jalaninTimer('2026-12-08T18:30:00+07:00','choqz','downloadBtnChoqz','timerWrapChoqz','popupChoqz','DOWNLOAD CHOQZ AI','choqz_rilis_terbuka');
 jalaninTimer('2026-12-12T18:30:00+07:00','marcox','downloadBtnMarcox','timerWrapMarcox','popupMarcox','DOWNLOAD MARCOX AI','marcox_rilis_terbuka');
 </script>
-</body>    
+</body>
 </html>
+        
